@@ -7,6 +7,7 @@ I am Thel Henglay, a first-year student, studying Cybersecurity at CADT.
 - How to write clear commit messages
 ## Tools I used
 - Zotero: saved and cited sources
-- Claude and Gemini: information and explaination
+- Claude and Gemini: information and explanations
+- GitHub: built my portfolio repository
 ## Contact
 https://www.linkedin.com/in/heng-l-717723458/
